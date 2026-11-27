@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI vs Normal OS</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>⚡ AI vs Normal OS (Live Comparison)</h1>
+
+<div class="container">
+
+    <!-- LEFT: NORMAL -->
+    <div class="panel normal">
+        <h2>Normal OS</h2>
+        <p>CPU: <span id="cpu_normal">0</span>%</p>
+        <p>Memory: <span id="memory_normal">0</span>%</p>
+        <canvas id="chartNormal"></canvas>
+    </div>
+
+    <!-- RIGHT: AI -->
+    <div class="panel ai">
+        <h2>AI Optimized OS</h2>
+        <p>CPU: <span id="cpu_ai">0</span>%</p>
+        <p>Memory: <span id="memory_ai">0</span>%</p>
+        <p class="improve">CPU Improvement: <span id="improvement_cpu">0</span>%</p>
+        <p class="improve">Memory Improvement: <span id="improvement_memory">0</span>%</p>
+        <canvas id="chartAI"></canvas>
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="/static/script.js"></script>
+
+</body>
+</html>
